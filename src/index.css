@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: "Outfit", "Plus Jakarta Sans", system-ui, sans-serif;
+    --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+/* Soft 3D elevated tactile card & button depth (clean single-elevation surface) */
+.card-3d {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow:
+    0 10px 24px -10px rgba(15, 23, 42, 0.08),
+    0 4px 0 0 #e2e8f0;
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.card-3d-interactive:hover {
+  transform: translateY(-3px);
+  border-color: #7dd3fc;
+  box-shadow:
+    0 16px 32px -12px rgba(2, 132, 199, 0.18),
+    0 6px 0 0 #bae6fd;
+}
+
+.card-3d-interactive:active {
+  transform: translateY(1px);
+  box-shadow:
+    0 4px 12px -4px rgba(2, 132, 199, 0.12),
+    0 2px 0 0 #bae6fd;
+}
+
+.btn-3d-primary {
+  box-shadow: 0 4px 0 0 #0369a1;
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 140ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 140ms ease;
+}
+
+.btn-3d-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 5px 0 0 #0369a1;
+}
+
+.btn-3d-primary:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 0 #0369a1;
+}
+
+.btn-3d-warm {
+  box-shadow: 0 4px 0 0 #c2410c;
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 140ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-3d-warm:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 0 #c2410c;
+}
+
+/* Mode Papan Interaktif Digital (IFP 75 inci) scaling */
+html.ifp-mode {
+  font-size: 19px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card-3d,
+  .card-3d-interactive,
+  .btn-3d-primary,
+  .btn-3d-warm {
+    transition: none;
+  }
+}

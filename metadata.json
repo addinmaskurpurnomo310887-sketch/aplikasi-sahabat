@@ -1,0 +1,8 @@
+{
+  "name": "SAHABAT — Sekolah Aman, Harmonis, dan Bebas Perundungan",
+  "description": "Aplikasi pendidikan anti-perundungan mobile-first untuk siswa SD kelas 1–6 dan guru karya Addin Maskur Purnomo, S.Pd – SDN Paluhombo 02.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
